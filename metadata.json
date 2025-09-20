@@ -1,0 +1,5 @@
+{
+  "name": "Wednesday: AI Code Generator",
+  "description": "A ChatGPT-style AI code assistant that helps users scaffold projects, write code snippets, debug, explain code, generate tests, and produce runnable starter projects using the Google Gemini API.",
+  "requestFramePermissions": []
+}
